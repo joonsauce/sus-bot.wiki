@@ -1,0 +1,2 @@
+# Welcome to the sus bot wiki!
+Sus bot was created to be a personalized Discord bot in my friend group, but now its available as a template bot for servers that want to have a bit of _sus_ in their servers. 
